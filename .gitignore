@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.env*
+*.joblib
+*.parquet
+*.mdb
+*.csv.gz
+*.csv
+!*/cv_scores.csv
