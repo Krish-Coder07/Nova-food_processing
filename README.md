@@ -38,4 +38,4 @@ Each folder has a notebook and a short README. The training folders include resu
 
 ## Credits
 
-Thanks to Prof. Ganesh Bagler and Mansi Goel. The original study is by Nalin Arora and coauthors, including Prof. Bagler. I used [Open Food Facts contributors’ data](https://world.openfoodfacts.org/data) and USDA FNDDS nutrient tables with NOVA labels from [Giulia Menichetti’s MLFoodProcessing repository](https://github.com/menicgiulia/MLFoodProcessing/tree/main/input_data).
+Thanks to Prof. Ganesh Bagler. The original study is by Nalin Arora and coauthors, including Prof. Bagler. I used [Open Food Facts contributors’ data](https://world.openfoodfacts.org/data) and USDA FNDDS nutrient tables with NOVA labels from [Giulia Menichetti’s MLFoodProcessing repository](https://github.com/menicgiulia/MLFoodProcessing/tree/main/input_data).
